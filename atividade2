@@ -1,0 +1,46 @@
+/**
+ * ConversorTemperatura
+ * Este programa utiliza uma temperatura fixa em graus Celsius (°C)
+ * e realiza a conversao para Fahrenheit (°F) e Kelvin (K), exibindo os resultados.
+ */
+public class ConversorTemperatura {
+
+    public static void main(String[] args) {
+        
+        // ===================================
+        // DADO FIXO
+        // ===================================
+        // Temperatura em Celsius fixada no codigo, usando o valor de exemplo 25.0 °C
+        double celsius = 25.0; // Valor fixo inserido
+
+        System.out.println("==================================================");
+        System.out.println("       CONVERSOR DE TEMPERATURAS (°C para °F/K)   ");
+        System.out.println("==================================================");
+        System.out.printf("Temperatura Celsius FIXA utilizada para o calculo: %.2f °C\n", celsius);
+        
+        // ===================================
+        // CÁLCULOS DAS CONVERSÕES
+        // ===================================
+
+        // Formula Fahrenheit: F = (C * 9/5) + 32
+        // Usamos 9.0/5.0 para garantir uma divisao de ponto flutuante
+        double fahrenheit = (celsius * 9.0 / 5.0) + 32;
+        
+        // Formula Kelvin: K = C + 273.15
+        double kelvin = celsius + 273.15;
+        
+        // ===================================
+        // APRESENTAÇÃO DOS RESULTADOS
+        // ===================================
+        
+        System.out.println("\n==================================================");
+        System.out.println("               RESULTADOS DA CONVERSÃO            ");
+        System.out.println("==================================================");
+        
+        // Exibe os resultados formatados (com duas casas decimais para maior precisao)
+        System.out.printf("Temperatura em Celsius: %.2f °C\n", celsius);
+        System.out.printf("Temperatura em Fahrenheit: %.2f °F\n", fahrenheit);
+        System.out.printf("Temperatura em Kelvin: %.2f K\n", kelvin);
+        System.out.println("==================================================");
+    }
+}
