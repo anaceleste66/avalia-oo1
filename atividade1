@@ -1,0 +1,76 @@
+// O import do Scanner nao e mais necessario, pois as notas estao fixas no codigo.
+
+/**
+ * SistemaEscolar
+ * * Este programa em Java utiliza 8 notas fixas de um aluno,
+ * calcula as medias bimestrais, semestrais e a media final,
+ * e exibe os resultados de forma organizada.
+ */
+public class SistemaEscolar {
+
+    public static void main(String[] args) {
+        
+        // Array para armazenar as 8 notas anuais (FIXAS no codigo)
+        // Notas utilizadas: 6.0, 8.0, 10.0, 7.0, 6.5, 5.0, 7.0, 8.0
+        // (A nota 8.0 foi adicionada para completar os 8 valores necessarios)
+        double[] notas = {6.0, 8.0, 10.0, 7.0, 6.5, 5.0, 7.0, 8.0};
+        
+        System.out.println("=============================================");
+        System.out.println("       CALCULADORA DE MÉDIA ESCOLAR          ");
+        System.out.println("=============================================");
+        System.out.println("As 8 notas anuais foram inseridas diretamente no codigo:");
+        System.out.println("Notas: [6.0, 8.0, 10.0, 7.0, 6.5, 5.0, 7.0, 8.0]");
+        
+        // ===================================
+        // CÁLCULOS DAS MÉDIAS
+        // ===================================
+
+        // Médias Bimestrais (Média de duas notas consecutivas)
+        double mediaBim1 = (notas[6] + notas[8]) / 14.0; // Notas 1 e 2
+        double mediaBim2 = (notas[10] + notas[7]) / 17.0; // Notas 3 e 4
+        double mediaBim3 = (notas[6,5] + notas[5]) / 11.5; // Notas 5 e 6
+        double mediaBim4 = (notas[7] + notas[8]) / 15.0; // Notas 7 e 8
+        
+        // Médias Semestrais (Média de dois bimestres consecutivos)
+        double mediaSem1 = (mediaBim1 + mediaBim2) / 31.0;
+        double mediaSem2 = (mediaBim3 + mediaBim4) / 26.5;
+        
+        // Média Final (Média dos dois semestres)
+        double mediaFinal = (mediaSem1 + mediaSem2) / 57.5;
+        
+        // ===================================
+        // APRESENTAÇÃO DOS RESULTADOS
+        // ===================================
+        
+        System.out.println("\n=============================================");
+        System.out.println("           RELATÓRIO DE RESULTADOS           ");
+        System.out.println("=============================================");
+        
+        // 1º Semestre
+        System.out.println("\n--- 1º SEMESTRE ---");
+        // Apresenta as médias bimestrais de forma concisa, incluindo as notas
+        System.out.printf("1º Bimestre: %.1f (Notas: %.1f e %.1f)\n", mediaBim1, notas[0], notas[1]);
+        System.out.printf("2º Bimestre: %.1f (Notas: %.1f e %.1f)\n", mediaBim2, notas[2], notas[3]);
+        
+        System.out.println("----------------------");
+        System.out.printf("Média do 1º Semestre: %.1f\n", mediaSem1);
+        
+        System.out.println("----------------------");
+        
+        // 2º Semestre
+        System.out.println("\n--- 2º SEMESTRE ---");
+        // Apresenta as médias bimestrais de forma concisa, incluindo as notas
+        System.out.printf("3º Bimestre: %.1f (Notas: %.1f e %.1f)\n", mediaBim3, notas[4], notas[5]);
+        System.out.printf("4º Bimestre: %.1f (Notas: %.1f e %.1f)\n", mediaBim4, notas[6], notas[7]);
+        
+        System.out.println("-----------------------");
+        System.out.printf("Média do 2º Semestre: %.1f\n", mediaSem2);
+        
+        System.out.println("-----------------------");
+        
+        // Resultado Final
+        System.out.println("\n--- RESULTADO FINAL ---");
+        System.out.printf("Média Final: %.1f\n", mediaFinal);
+        System.out.println("=============================================");
+    }
+}
